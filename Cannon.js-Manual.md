@@ -132,6 +132,51 @@ Note: the testbed is written using Three.js. CANNON.Demo is not part of the Cann
 
 ## The World class
 
+### About
+The b2World class contains the bodies and constraints. It manages all aspects of the simulation. Much of your interactions with Cannon.js will be with a CANNON.World object.
+
+### Creating a World
+Creating a world is fairly simple. You just need to provide a Broadphase algorithm and set your configuration settings.
+
+```
+var myWorld = new CANNON.World();
+myWorld.broadphase = new NaiveBroadphase();
+myWorld.solver.iterations = 10; // Optional
+myWorld.gravity.set(0,0,-9.82); // Optional
+```
+
+### Using a World
+The world class contains factories for creating and destroying bodies and joints. These factories are discussed later in the sections on bodies and joints. There are some other interactions with CANNON.World that I will cover now.
+
+### Simulation
+The world class is used to drive the simulation. You specify a time step and a velocity and position iteration count. For example:
+
+```
+var timeStep = 1.0 / 60.0;
+myWorld.step(timeStep);
+```
+
+After the time step you can examine your bodies and joints for information. Most likely you will grab the position off the bodies so that you can update your actors and render them. You can perform the time step anywhere in your game loop, but you should be aware of the order of things. For example, you must create bodies before the time step if you want to get collision results for the new bodies in that frame.
+
+As I discussed above in the HelloWorld tutorial, you should use a fixed time step. By using a larger time step you can improve performance in low frame rate scenarios. But generally you should use a time step no larger than 1/30 seconds. A time step of 1/60 seconds will usually deliver a high quality simulation.
+
+The iteration count controls how many times the constraint solver sweeps over all the contacts and joints in the world. More iteration always yields a better simulation. But don't trade a small time step for a large iteration count. 60Hz and 10 iterations is far better than 30Hz and 20 iterations.
+
+## Exploring the World
+The world is a container for bodies, contacts, and constraints. You can grab the body, contact, and joint lists off the world and iterate over them. For example, this prints all body x positions:
+
+```
+for(var i=0; i<myWorld.bodies.length; i++){
+  console.log(myWorld.bodies[i].position.x);
+}
+```
+
+### AABB Queries
+... not implemented yet ...
+
+### Ray Casts
+... not implemented ...
+
 ## Collision
 ### Shapes
 ### Broadphase
