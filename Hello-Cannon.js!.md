@@ -1,4 +1,4 @@
-cannon.js/README.markdown contains a Hello World project. The script creates a ground plane and a dynamic sphere. This code does not contain any graphics. All you will see is text output in the console of the box's position over time.
+cannon.js/README.markdown contains a Hello World project. The script creates a static ground plane and a dynamic sphere. This code does not contain any graphics. All you will see is text output in the console of the box's position over time.
 This is a good example of how to get up and running with Cannon.js.
 
 # Creating a World
@@ -37,13 +37,12 @@ In step 2 we create this RigidBody. Bodies become static if the mass is set to z
 For step 3 we add the body to the world. By adding it to the world it will move according to forces it is subject to, and collide with other objects.
 
 # Creating a static ground plane
-We begin by creating a normal vector. This vector should be of length 1 and points in the direction which you want the plane to face.
-Second step is to create the plane shape, and then the body. We give the body zero mass, this will assure the ground body to become static.
+First step is to create the plane shape, and then the body. We give the body zero mass, this will assure the ground body to become static.
+The orientation of the plane is by default in the z direction. In other words; its normal is (0,0,1). If we want to make it face in some other direction we have to change the orientation of the RigidBody (see Rigidbody.quaternion).
 Last, we add the ground body to the scene.
 
 ```
-var normal = new CANNON.Vec3(0,0,1);
-var groundShape = new CANNON.Plane(normal);
+var groundShape = new CANNON.Plane();
 var groundBody = new CANNON.RigidBody(0,groundShape);
 world.add(groundBody);
 ```
@@ -55,16 +54,17 @@ So we have initialized the static ground plane and a dynamic sphere. We just hav
 Cannon.js uses a computational algorithm called an integrator. Integrators simulate the physics equations at discrete points of time. This goes along with the traditional game loop where we essentially have a flip book of movement on the screen. So we need to pick a time step for Cannon.js. Generally physics engines for games like a time step at least as fast as 60Hz or 1/60 seconds. You can get away with larger time steps, but you will have to be more careful about setting up the definitions for your world.
 
 ```
-var timeStep = 1.0 / 60.0;
+var timeStep = 1.0 / 60.0; // seconds
 ```
 
-In addition to the integrator, Cannon.js also uses a constraint solver. The constraint solver solves all the constraints in the simulation, one at a time. A single constraint can be solved perfectly. However, when we solve one constraint, we slightly disrupt other constraints. To get a good solution, we need to iterate over all constraints a number of times. In this phase the solver computes the impulses necessary for the bodies to move correctly. 
+In addition to the integrator, Cannon.js also uses a constraint solver. The constraint solver solves all the constraints in the simulation. A single constraint can be solved perfectly. However, when we solve one constraint, we slightly disrupt other constraints. To get a good solution, we need to iterate over all constraints a number of times. In this phase the solver computes the impulses necessary for the bodies to move correctly. 
 The suggested iteration count for Cannon.js is around 5. You can tune this number to your liking, just keep in mind that this has a trade-off between speed and accuracy. Using fewer iterations increases performance but accuracy suffers. Likewise, using more iterations decreases performance but improves the quality of your simulation. For this simple example, we don't need much iteration. Here are our chosen iteration counts.
 world.solver.iterations = 2;
-
 Note that the time step and the iteration count are completely unrelated. An iteration is not a sub-step. One solver iteration is a single pass over all the constraints within a time step. You can have multiple passes over the constraints within a single time step.
-We are now ready to begin the simulation loop. In your game the simulation loop can be merged with your game loop. In each pass through your game loop you call world.step(). Just one call is usually enough, depending on your frame rate and your physics time step.
-The Hello World program was designed to be simple, so it has no graphical output. The code prints out the position and rotation of the dynamic body.
+
+We are now ready to begin the simulation loop. In your game the simulation loop can be merged with your game loop. In each pass through your game loop you call ```world.step(timeStep)```. Just one call is usually enough, depending on your frame rate and your physics time step.
+
+The Hello World program was designed to be simple, so it has no graphical output. The code prints out the position of the dynamic body.
 
 Here is the simulation loop that simulates 60 time steps for a total of 1 second of simulated time.
 
@@ -78,13 +78,13 @@ for (var i = 0; i < 60; ++i){
 The output shows the box falling and landing on the ground box. Your output should look like this:
 
 ```
-0.00 4.00 0.00 // (This needs to be updated)
-0.00 3.99 0.00
-0.00 3.98 0.00
+0 0 4
+0 0 3.99
+0 0 3.98
 ...
-0.00 1.25 0.00
-0.00 1.13 0.00
-0.00 1.01 0.00
+0 0 1.25
+0 0 1.13
+0 0 1.01
 ```
 
 # The CANNON.Demo framework
