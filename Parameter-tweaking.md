@@ -1,11 +1,15 @@
-To get hard contacts and stiff constraints you need to do some parameter tweaking. Here is a list of things you may want to look at when building the perfect simulation. I suggest opening a [demo](http://schteppe.github.com/cannon.js/), and use the interactive controls to fiddle with the following parameters to understand how they affect the simulations.
+To get hard contacts and stiff constraints you need to do some parameter tweaking. Here is a list of things you may want to look at when building the perfect simulation.
 
 # Timestep size
 ```
-var timeStep = 1/60;
-world.step(timeStep);
+world.step(1/60); // Steps forward in time from t=0 to t=0.01666...
 ```
 The time step size is very important for simulation quality. Using a smaller timestep will increase precision in most things that happen in Cannon.js, with the cost of more computations. Some real-time simulators suggests that a timestep of 1/60=0.01666... seconds is enough for most use cases. May be true in many cases, but not all.
+For most HTML5 rendering engines, we are rendering at 60Hz. Therefore a time step of around 60Hz is good. If you want a smaller time step size for higher precision, it can be convenient to do two half-steps instead of a single step:
+```
+world.step(1/120); // Steps forward in time from t=0 to t=0.008333...
+world.step(1/120); // Steps forward in time from t=0.008333 to t=0.01666...
+```
 
 # Solver iterations
 ```
