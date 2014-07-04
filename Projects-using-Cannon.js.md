@@ -6,3 +6,4 @@ A list of projects using the physics engine.
 * [fps0](https://github.com/dirkk0/fps0), a multiplayer, multidevice first-person shooter prototype by [dirkk0](https://github.com/dirkk0)
 * [Physics multiplay](https://github.com/Ostkaka/physicsmultiplay), a multiplayer physics playground by [Ostkaka](https://github.com/Ostkaka)
 * [marbleTable](http://jeromeetienne.github.io/marbleTable/), a physics-based WebGL pool game by [jeromeetienne](https://github.com/jeromeetienne)
+* [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
