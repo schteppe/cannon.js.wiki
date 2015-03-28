@@ -21,5 +21,5 @@ A list of projects using the physics engine.
 * [Character Controller test](https://goote.ch/7ddc52c0f03245d281ebccd465841903.scene/) by schteppe
 * [Goofy vehicle editor](http://schteppe.github.io/vehicle-editor/) by schteppe
 * [McLaren pull reveal](https://goote.ch/e664af4cf53b4202906b5deb93907d0d.scene/) by schteppe and Joakim Areschoug
-* [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html)
+* [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html) by Kirill Edelman
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
