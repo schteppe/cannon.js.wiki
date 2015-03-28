@@ -16,5 +16,7 @@ A list of projects using the physics engine.
 
 ## Other
 
-* [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
+* [Cannon.js Vehicle designer](http://www.spacejack.ca/projects/drive/) by Mike Linkovich
+* [Goofy vehicle editor](http://schteppe.github.io/vehicle-editor/)
 * [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html)
+* [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
