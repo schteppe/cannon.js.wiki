@@ -17,3 +17,4 @@ A list of projects using the physics engine.
 ## Other
 
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
+* [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html)
