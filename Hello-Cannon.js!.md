@@ -38,12 +38,12 @@ For step 3 we add the body to the world. By adding it to the world it will move 
 
 # Creating a static ground plane
 First step is to create the plane shape, and then the body. We give the body zero mass, this will assure the ground body to become static.
-The orientation of the plane is by default in the z direction. In other words; its normal is (0,0,1). If we want to make it face in some other direction we have to change the orientation of the RigidBody (see Rigidbody.quaternion).
+The orientation of the plane is by default in the z direction. In other words; its normal is (0,0,1). If we want to make it face in some other direction we have to change the orientation of the Body (see Body.quaternion).
 Last, we add the ground body to the scene.
 
 ```
 var groundShape = new CANNON.Plane();
-var groundBody = new CANNON.RigidBody(0,groundShape);
+var groundBody = new CANNON.Body({ mass: 0, shape: groundShape });
 world.add(groundBody);
 ```
 
