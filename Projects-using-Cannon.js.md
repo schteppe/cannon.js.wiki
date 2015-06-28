@@ -14,6 +14,7 @@ A list of projects using the physics engine.
 * [SpaceJack Bowling](http://www.spacejack.ca/bowling/) by Mike Linkovich
 * [marbleTable](http://jeromeetienne.github.io/marbleTable/), a physics-based WebGL pool game by [jeromeetienne](https://github.com/jeromeetienne)
 * [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
+* [Crokinole](http://butchersworkshop.com/crokinole/) by [Butchers Workshop](http://butchersworkshop.com/)
 
 ## Other
 
