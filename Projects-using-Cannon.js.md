@@ -8,13 +8,15 @@ A list of projects using the physics engine.
 ## Games
 * [Adust](http://adust.jit.su/), a futuristic spacecraft game by [wivlaro](https://github.com/wivlaro)
 * [Angry Birds Go: Mini Create](http://mini-dev.gooengine.com/)
+* [Crokinole](http://butchersworkshop.com/crokinole/) by [Butchers Workshop](http://butchersworkshop.com/)
 * Dice it!, a dice throwing app [for Android](https://play.google.com/store/apps/details?id=net.sikker.diceappfree) and [iPhone](https://itunes.apple.com/us/app/dice-app/id570201600?mt=8) by [huulbaek](https://github.com/huulbaek)
+* [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
 * [fps0](https://github.com/dirkk0/fps0), a multidevice first-person shooter prototype by [dirkk0](https://github.com/dirkk0)
+* [Marble Table](http://jeromeetienne.github.io/marbleTable/), a physics-based WebGL pool game by [jeromeetienne](https://github.com/jeromeetienne)
 * [Physics multiplay](https://github.com/Ostkaka/physicsmultiplay), a multiplayer physics playground by [Ostkaka](https://github.com/Ostkaka)
 * [SpaceJack Bowling](http://www.spacejack.ca/bowling/) by Mike Linkovich
-* [marbleTable](http://jeromeetienne.github.io/marbleTable/), a physics-based WebGL pool game by [jeromeetienne](https://github.com/jeromeetienne)
-* [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
-* [Crokinole](http://butchersworkshop.com/crokinole/) by [Butchers Workshop](http://butchersworkshop.com/)
+* [TRIF](http://www.trifgame.com/) by [Joakim Areschoug](https://twitter.com/areschoug), [Nils Friberg](http://modebloggen.deviantart.com/), Johannes Söderberg and the Goo Technologies Team.
+
 
 ## Other
 
