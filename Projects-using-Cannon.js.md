@@ -28,4 +28,4 @@ A list of projects using the physics engine.
 * [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html) by Kirill Edelman
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
 * [Streetlights](http://www.inear.se/2014/12/streetlights/) by Einar Öberg
-* [Santa's Factory minigame](http://siemens.com/santa?interaction3) by [Patrick Matte](https://twitter.com/patmat) ([video](https://vine.co/v/im6Qw3b9O5Y))
+* [Siemens Xmas Campaign minigame](http://siemens.com/santa?interaction3) by [Patrick Matte](https://twitter.com/patmat) ([video](https://vine.co/v/im6Qw3b9O5Y))
