@@ -24,6 +24,7 @@ A list of projects using the physics engine.
 * [Cannon.js Vehicle designer](http://www.spacejack.ca/projects/drive/) by Mike Linkovich
 * [Character Controller test](https://goote.ch/7ddc52c0f03245d281ebccd465841903.scene/) by schteppe
 * [Goofy vehicle editor](http://schteppe.github.io/vehicle-editor/) by schteppe
+* [Gift detonator](http://christmasexperiments.com/xps/01/giftDetonator/), a Christmas experiment by Josh Freeman
 * [McLaren pull reveal](https://goote.ch/e664af4cf53b4202906b5deb93907d0d.scene/) by schteppe and Joakim Areschoug
 * [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html) by Kirill Edelman
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
