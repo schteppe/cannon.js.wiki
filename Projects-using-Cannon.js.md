@@ -8,7 +8,7 @@ A list of projects using the physics engine.
 
 ## Games
 * [Adust](http://adust.jit.su/), a futuristic spacecraft game by [wivlaro](https://github.com/wivlaro)
-* [Angry Birds Go: Mini Create](http://mini-dev.gooengine.com/)
+* [Angry Birds Go: Mini Create](http://mini-dev.gooengine.com/) ([video](https://vine.co/v/OqhXI9wVZYO))
 * [Crokinole](http://butchersworkshop.com/crokinole/) by [Butchers Workshop](http://butchersworkshop.com/)
 * Dice it!, a dice throwing app [for Android](https://play.google.com/store/apps/details?id=net.sikker.diceappfree) and [iPhone](https://itunes.apple.com/us/app/dice-app/id570201600?mt=8) by [huulbaek](https://github.com/huulbaek)
 * [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
@@ -30,3 +30,4 @@ A list of projects using the physics engine.
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
 * [Streetlights](http://www.inear.se/2014/12/streetlights/) by Einar Öberg
 * [Siemens Xmas Campaign minigame](http://siemens.com/santa?interaction3) by [Patrick Matte](https://twitter.com/patmat) ([video](https://vine.co/v/im6Qw3b9O5Y))
+* [Santa heightfield/sled demo](http://yomotsu.net/blog/assets/2015-12-25-xmas/demo/index2.html) by [@yomotsu](https://twitter.com/yomotsu) ([video](https://vine.co/v/iALJV1wOOZq))
