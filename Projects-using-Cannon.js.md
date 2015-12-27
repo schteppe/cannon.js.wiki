@@ -28,6 +28,6 @@ A list of projects using the physics engine.
 * [McLaren pull reveal](https://goote.ch/e664af4cf53b4202906b5deb93907d0d.scene/) by schteppe and Joakim Areschoug
 * [PixelBox Cannon.js physics example](http://gogoat.com/pixelbox/example8.html) by Kirill Edelman
 * [SceneVR](http://www.scenevr.com/), A platform for creating virtual reality scenes using tools web developers are experienced with.
-* [Streetlights](http://www.inear.se/2014/12/streetlights/) by Einar Öberg
+* [Streetlights](http://www.inear.se/2014/12/streetlights/) by [Einar Öberg](https://twitter.com/inear) ([video](https://vine.co/v/iALgixMXtOn))
 * [Siemens Xmas Campaign minigame](http://siemens.com/santa?interaction3) by [Patrick Matte](https://twitter.com/patmat) ([video](https://vine.co/v/im6Qw3b9O5Y))
 * [Santa heightfield/sled demo](http://yomotsu.net/blog/assets/2015-12-25-xmas/demo/index2.html) by [@yomotsu](https://twitter.com/yomotsu) ([video](https://vine.co/v/iALJV1wOOZq))
