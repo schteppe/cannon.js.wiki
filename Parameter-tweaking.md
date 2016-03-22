@@ -38,3 +38,11 @@ To conclude, smaller gravity force can make contacts better.
 ```
 world.gravity.set(0,0,-10);
 ```
+
+# Air Resistance
+If you want objects to slow down when unhindered you can use `linearDamping`.
+
+```
+var sphereBody = new CANNON.Body({mass: 5});
+sphereBody.linearDamping = 0.3;
+```
