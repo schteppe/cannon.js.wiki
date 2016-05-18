@@ -9,6 +9,7 @@ A list of projects using the physics engine.
 ## Games
 * [Adust](http://adust.jit.su/), a futuristic spacecraft game by [wivlaro](https://github.com/wivlaro)
 * [Angry Birds Go: Mini Create](http://mini-dev.gooengine.com/) ([video](https://vine.co/v/OqhXI9wVZYO))
+* [CraftyBall](https://www.craftyball.com/)
 * [Crokinole](http://butchersworkshop.com/crokinole/) by [Butchers Workshop](http://butchersworkshop.com/)
 * Dice it!, a dice throwing app [for Android](https://play.google.com/store/apps/details?id=net.sikker.diceappfree) and [iPhone](https://itunes.apple.com/us/app/dice-app/id570201600?mt=8) by [huulbaek](https://github.com/huulbaek)
 * [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
