@@ -5,6 +5,7 @@ A list of projects using the physics engine.
 * [Babylon.js](http://www.babylonjs.com/), a 3D engine based on webgl and javascript.
 * [Goo Engine](http://www.goocreate.com/), a WebGL engine and production tool.
 * [WhitestormJS](http://whitestormjs.xyz/) a library which combines Three.js and Cannon.js, making WebGL development easy.
+* [SuperPowers](http://superpowers-html5.com)
 
 ## Games
 * [Adust](http://adust.jit.su/), a futuristic spacecraft game by [wivlaro](https://github.com/wivlaro)
