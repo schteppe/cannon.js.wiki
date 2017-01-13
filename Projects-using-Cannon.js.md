@@ -23,6 +23,7 @@ A list of projects using the physics engine.
 
 ## Other
 
+* [Limp Body Beat](http://www.adultswim.com/etcetera/limp-body-beat/?s=aaaaaaaaaaaaaaaaaaaaaaaa,b=240,a=1,c=1)
 * [Cannon.js Vehicle designer](http://www.spacejack.ca/projects/drive/) by Mike Linkovich
 * [Character Controller test](https://goote.ch/7ddc52c0f03245d281ebccd465841903.scene/) by schteppe
 * [Goofy vehicle editor](http://schteppe.github.io/vehicle-editor/) by schteppe
