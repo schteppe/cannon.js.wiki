@@ -17,6 +17,7 @@ A list of projects using the physics engine.
 * [Enraged Fowls](http://technohippy.github.io/threejs-toys/angry-birds/), a 3D version of Angry Birds by [technohippy](https://github.com/technohippy)
 * [fps0](https://github.com/dirkk0/fps0), a multidevice first-person shooter prototype by [dirkk0](https://github.com/dirkk0)
 * [Marble Table](http://jeromeetienne.github.io/marbleTable/), a physics-based WebGL pool game by [jeromeetienne](https://github.com/jeromeetienne)
+* [Perplexus Shadow](https://ajna4taiga.no-ip.org/PerplexusShadowOpen/PerplexusProd.html) ([videos](https://www.youtube.com/watch?v=vzvlNru_Vw4&list=PLV6C1voQ9Mm0MFTAq531ACLazSa-oQlHa), [forum post](http://www.html5gamedevs.com/topic/26697-perplexus-shadow-open-webgl-project/))
 * [Physics multiplay](https://github.com/Ostkaka/physicsmultiplay), a multiplayer physics playground by [Ostkaka](https://github.com/Ostkaka)
 * [SpaceJack Bowling](http://www.spacejack.ca/bowling/) by Mike Linkovich
 * [TRIF](http://www.trifgame.com/) by [Joakim Areschoug](https://twitter.com/areschoug), [Nils Friberg](http://modebloggen.deviantart.com/), Johannes Söderberg and the Goo Technologies Team.
