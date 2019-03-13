@@ -27,7 +27,7 @@ Bodies are built using the following steps:
 ```
 var mass = 5, radius = 1;
 var sphereShape = new CANNON.Sphere(radius); // Step 1
-var sphereBody = new CANNON.Body({mass: mass, shape: sphereShape); // Step 2
+var sphereBody = new CANNON.Body({mass: mass, shape: sphereShape}); // Step 2
 sphereBody.position.set(0,0,0);
 world.add(sphereBody); // Step 3
 ```
